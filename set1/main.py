@@ -85,7 +85,7 @@ def xor_one_byte(var):
 
 
 print('Set 1 - Exercise 4')
-f = open('D:/Users/Hugo/Desktop/4.txt', 'r')
+f = open('4.txt', 'r')
 for each in f:
     # print(each)
     xor_one_byte(each)
